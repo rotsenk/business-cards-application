@@ -1,0 +1,32 @@
+{
+  "name": "business-cards-app",
+  "version": "1.0.0",
+  "description": "Modern digital business card gallery with 3D flip animations",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint src --ext js,jsx",
+    "test": "vitest",
+    "init:tailwind": "tailwindcss init -p"
+  },
+  "dependencies": {
+    "lucide-react": "^0.263.1",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^5.16.5",
+    "@testing-library/react": "^14.0.0",
+    "@tailwindcss/postcss": "^4.1.12",
+    "@vitejs/plugin-react": "^4.0.0",
+    "autoprefixer": "^10.4.14",
+    "eslint": "^8.42.0",
+    "eslint-plugin-react": "^7.32.2",
+    "postcss": "^8.4.31",
+    "tailwindcss": "^3.3.2",
+    "vite": "^7.3.1",
+    "vitest": "^4.0.18"
+  }
+}
